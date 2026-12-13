@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**gauravbasokund2005-rgb/gauravbasokund2005-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gaurav Kumar 👋
 
-Here are some ideas to get you started:
+### Student | Aspiring Machine Learning Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a student at Amritsar Group of Colleges (IKGPTU), currently building my skills in Python and Machine Learning through hands-on projects.
+
+## 🚀 What I'm Doing
+- 🎓 Studying at Amritsar Group of Colleges
+- 🤖 Selected as a Machine Learning Intern at CodeAlpha (Virtual)
+- 🌱 Learning Python, scikit-learn and Deep Learning basics
+
+## 🛠️ Skills & Tools
+**Learning:** Python · Machine Learning · scikit-learn
+**Tools:** Git · GitHub · Google Colab
+
+## 📂 Projects
+- [My Website](https://github.com/gauravbasokund2005-rgb/My-website)
+- [Concurrent Order Processing](https://github.com/gauravbasokund2005-rgb/concurrent-order-processing)
+- Machine Learning projects coming soon
+
+## 📫 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/gaurav-kumar-singh25)
